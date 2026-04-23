@@ -1,0 +1,16 @@
+.DS_Store
+*.py[cod]
+__pycache__/
+
+runtime/
+standalone_app/runtime/
+standalone_app/.vendor/
+standalone_app/.venv/
+standalone_app/.playwright-cli/
+standalone_app/output/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
